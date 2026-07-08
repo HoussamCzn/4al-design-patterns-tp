@@ -2,6 +2,9 @@
 
 - [Printing of Official Documents](#printing-of-official-documents)
   - [Context](#context)
+  - [Run](#run)
+    - [Using UVicorn](#using-uvicorn)
+    - [Using Python](#using-python)
   - [Design patterns](#design-patterns)
     - [Template Method](#template-method)
     - [Adapter](#adapter)
@@ -10,6 +13,24 @@
 ## Context
 
 Printing system for the production of administrative documents (ID card, Passport, Health Insurance (Vitale) Card).
+
+## Run
+
+### Using UVicorn
+
+```bash
+uv venv
+source .venv/bin/activate
+uv run main.py
+```
+
+### Using Python
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python main.py
+```
 
 ## Design patterns
 
