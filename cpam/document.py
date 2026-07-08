@@ -25,16 +25,5 @@ class Document(ABC):
 
 
 class VitaleCard(Document):
-    def __init__(self: Self, number: int, name: str, birth_date: datetime):
-        self.number = number
-        self.name = name
-        self.birth_date = birth_date
-
-    def __str__(self: Self) -> str:
-        return f"VitaleCard(number={self.number}, name={self.name}, birth_date={self.birth_date})"
-
-    def __repr__(self: Self) -> str:
-        return self.__str__()
-
     def cut_card(self: Self):
         print("Cutting card with format 'Carte Vitale'.")

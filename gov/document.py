@@ -1,5 +1,4 @@
 from abc import ABC, abstractmethod
-from datetime import datetime
 from typing import Self
 
 
@@ -26,17 +25,6 @@ class Document(ABC):
 
 
 class IdentityCard(Document):
-    def __init__(self: Self, number: int, name: str, birth_date: datetime):
-        self.number = number
-        self.name = name
-        self.birth_date = birth_date
-
-    def __str__(self: Self) -> str:
-        return f"IdentityCard(number={self.number}, name={self.name}, birth_date={self.birth_date})"
-
-    def __repr__(self: Self) -> str:
-        return self.__str__()
-
     def decouper(self: Self):
         print("Découpage au format 'Carte'.")
 
@@ -45,17 +33,6 @@ class IdentityCard(Document):
 
 
 class Passport(Document):
-    def __init__(self: Self, number: int, name: str, birth_date: datetime):
-        self.number = number
-        self.name = name
-        self.birth_date = birth_date
-
-    def __str__(self: Self) -> str:
-        return f"Passport(number={self.number}, name={self.name}, birth_date={self.birth_date})"
-
-    def __repr__(self: Self) -> str:
-        return self.__str__()
-
     def decouper(self: Self):
         print("Découpage au format 'Livret'.")
 
